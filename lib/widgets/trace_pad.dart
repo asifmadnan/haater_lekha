@@ -98,10 +98,12 @@ class _TracePadState extends State<TracePad> {
           ),
           child: ClipRRect(
             borderRadius: BorderRadius.circular(16),
-            child: GestureDetector(
-              onPanStart: (d) => setState(() => _points.add(d.localPosition)),
-              onPanUpdate: (d) => setState(() => _points.add(d.localPosition)),
-              onPanEnd: (_) => setState(() => _points.add(null)),
+            child: Listener(
+              behavior: HitTestBehavior.opaque,
+              onPointerDown: (e) => setState(() => _points.add(e.localPosition)),
+              onPointerMove: (e) => setState(() => _points.add(e.localPosition)),
+              onPointerUp: (_) => setState(() => _points.add(null)),
+              onPointerCancel: (_) => setState(() => _points.add(null)),
               child: CustomPaint(
                 size: const Size(_padWidth, _padHeight),
                 painter: _CombinedPainter(

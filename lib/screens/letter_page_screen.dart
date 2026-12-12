@@ -4,41 +4,16 @@ import '../services/audio_service.dart';
 import '../widgets/example_card.dart';
 import '../widgets/trace_pad.dart';
 
-class LetterPageScreen extends StatefulWidget {
+class LetterPageScreen extends StatelessWidget {
   final List<Letter> letters;
   final int startIndex;
 
   const LetterPageScreen({super.key, required this.letters, required this.startIndex});
 
   @override
-  State<LetterPageScreen> createState() => _LetterPageScreenState();
-}
-
-class _LetterPageScreenState extends State<LetterPageScreen> {
-  late final PageController _controller;
-
-  @override
-  void initState() {
-    super.initState();
-    _controller = PageController(initialPage: widget.startIndex);
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: PageView.builder(
-        controller: _controller,
-        itemCount: widget.letters.length,
-        itemBuilder: (context, index) {
-          return _SingleLetterPage(letter: widget.letters[index]);
-        },
-      ),
+      body: _SingleLetterPage(letter: letters[startIndex]),
     );
   }
 }

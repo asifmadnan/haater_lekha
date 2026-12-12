@@ -15,7 +15,7 @@ class AboutScreen extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const SizedBox(height: 16),
               // Logo
@@ -55,14 +55,14 @@ class AboutScreen extends StatelessWidget {
               const SizedBox(height: 16),
               _CreditRow(title: 'Voice (AI)', detail: 'ElevenLabs', url: 'https://elevenlabs.io'),
               const SizedBox(height: 12),
-              _CreditRow(title: 'Voice (Placeholder)', detail: 'Google Translate TTS', url: 'https://translate.google.com'),
+              _CreditRow(title: 'Research', detail: 'Google Translate', url: 'https://translate.google.com'),
               const SizedBox(height: 12),
               _CreditRow(title: 'AI Assistant', detail: 'Anthropic Claude', url: 'https://anthropic.com'),
               const SizedBox(height: 24),
               const Divider(),
               const SizedBox(height: 16),
               Text(
-                'Made with ❤️ for Bengali children everywhere.',
+                'Made with ❤️ for everyone who loves Bangla language.',
                 style: TextStyle(fontSize: 13, color: Colors.grey[600]),
                 textAlign: TextAlign.center,
               ),
