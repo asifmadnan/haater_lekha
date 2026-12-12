@@ -3,8 +3,9 @@ import 'package:flutter/material.dart';
 
 class TracePad extends StatefulWidget {
   final String letter;
+  final void Function(bool)? onDrawingChanged;
 
-  const TracePad({super.key, required this.letter});
+  const TracePad({super.key, required this.letter, this.onDrawingChanged});
 
   @override
   State<TracePad> createState() => _TracePadState();
@@ -100,10 +101,10 @@ class _TracePadState extends State<TracePad> {
             borderRadius: BorderRadius.circular(16),
             child: Listener(
               behavior: HitTestBehavior.opaque,
-              onPointerDown: (e) => setState(() => _points.add(e.localPosition)),
+              onPointerDown: (e) { widget.onDrawingChanged?.call(true); setState(() => _points.add(e.localPosition)); },
               onPointerMove: (e) => setState(() => _points.add(e.localPosition)),
-              onPointerUp: (_) => setState(() => _points.add(null)),
-              onPointerCancel: (_) => setState(() => _points.add(null)),
+              onPointerUp: (_) { widget.onDrawingChanged?.call(false); setState(() => _points.add(null)); },
+              onPointerCancel: (_) { widget.onDrawingChanged?.call(false); setState(() => _points.add(null)); },
               child: CustomPaint(
                 size: const Size(_padWidth, _padHeight),
                 painter: _CombinedPainter(

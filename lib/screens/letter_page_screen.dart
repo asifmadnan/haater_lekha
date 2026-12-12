@@ -28,6 +28,7 @@ class _SingleLetterPage extends StatefulWidget {
 
 class _SingleLetterPageState extends State<_SingleLetterPage> {
   bool _canPlay = false;
+  bool _isDrawing = false;
 
   @override
   void initState() {
@@ -42,6 +43,7 @@ class _SingleLetterPageState extends State<_SingleLetterPage> {
     final letter = widget.letter;
     return SafeArea(
       child: SingleChildScrollView(
+        physics: _isDrawing ? const NeverScrollableScrollPhysics() : const ClampingScrollPhysics(),
         padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -86,7 +88,10 @@ class _SingleLetterPageState extends State<_SingleLetterPage> {
             // Tracing practice
             const Text('Practice', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.grey)),
             const SizedBox(height: 12),
-            TracePad(letter: letter.char),
+            TracePad(
+              letter: letter.char,
+              onDrawingChanged: (drawing) => setState(() => _isDrawing = drawing),
+            ),
           ],
         ),
       ),
