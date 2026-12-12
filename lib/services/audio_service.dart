@@ -7,19 +7,24 @@ class AudioService {
 
   final AudioPlayer _player = AudioPlayer();
 
-  Future<bool> canPlay(String assetPath) async {
+  String _resolve(String path) {
+    if (path.startsWith('assets/')) return path;
+    return 'assets/audio/$path';
+  }
+
+  Future<bool> canPlay(String path) async {
     try {
-      await rootBundle.load(assetPath);
+      await rootBundle.load(_resolve(path));
       return true;
     } catch (_) {
       return false;
     }
   }
 
-  Future<void> play(String assetPath) async {
+  Future<void> play(String path) async {
     try {
       await _player.stop();
-      await _player.setAsset(assetPath);
+      await _player.setAsset(_resolve(path));
       await _player.play();
     } catch (_) {
       // audio not available
