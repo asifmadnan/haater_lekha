@@ -5,6 +5,9 @@ import 'models/letter.dart';
 import 'screens/contents_screen.dart';
 
 void main() {
+  FlutterError.onError = (details) {
+    FlutterError.presentError(details);
+  };
   runApp(const KolomPakhiApp());
 }
 
