@@ -1,19 +1,81 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../models/letter.dart';
 import '../services/audio_service.dart';
 
-class ExampleCard extends StatefulWidget {
+class ExampleCarousel extends StatefulWidget {
+  final List<Example> examples;
+  final String highlight;
+
+  const ExampleCarousel({super.key, required this.examples, required this.highlight});
+
+  @override
+  State<ExampleCarousel> createState() => _ExampleCarouselState();
+}
+
+class _ExampleCarouselState extends State<ExampleCarousel> {
+  final PageController _controller = PageController(viewportFraction: 0.85);
+  int _current = 0;
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        SizedBox(
+          height: 240,
+          child: PageView.builder(
+            controller: _controller,
+            itemCount: widget.examples.length,
+            onPageChanged: (i) => setState(() => _current = i),
+            itemBuilder: (context, i) => Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 6),
+              child: _ExampleSlide(
+                example: widget.examples[i],
+                highlight: widget.highlight,
+              ),
+            ),
+          ),
+        ),
+        if (widget.examples.length > 1) ...[
+          const SizedBox(height: 10),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: List.generate(widget.examples.length, (i) => AnimatedContainer(
+              duration: const Duration(milliseconds: 200),
+              margin: const EdgeInsets.symmetric(horizontal: 4),
+              width: i == _current ? 20 : 8,
+              height: 8,
+              decoration: BoxDecoration(
+                color: i == _current ? Colors.orange : Colors.grey.withValues(alpha: 0.35),
+                borderRadius: BorderRadius.circular(4),
+              ),
+            )),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _ExampleSlide extends StatefulWidget {
   final Example example;
   final String highlight;
 
-  const ExampleCard({super.key, required this.example, required this.highlight});
+  const _ExampleSlide({required this.example, required this.highlight});
 
   @override
-  State<ExampleCard> createState() => _ExampleCardState();
+  State<_ExampleSlide> createState() => _ExampleSlideState();
 }
 
-class _ExampleCardState extends State<ExampleCard> {
+class _ExampleSlideState extends State<_ExampleSlide> {
   bool _canPlay = false;
+  bool _hasImage = false;
 
   @override
   void initState() {
@@ -21,6 +83,11 @@ class _ExampleCardState extends State<ExampleCard> {
     AudioService.shared.canPlay(widget.example.audio).then((v) {
       if (mounted) setState(() => _canPlay = v);
     });
+    if (widget.example.image.isNotEmpty) {
+      rootBundle.load('assets/images/${widget.example.image}').then((_) {
+        if (mounted) setState(() => _hasImage = true);
+      }).catchError((_) {});
+    }
   }
 
   List<InlineSpan> _buildHighlightedSpans() {
@@ -34,7 +101,6 @@ class _ExampleCardState extends State<ExampleCard> {
     }
 
     int start = 0;
-    // Find all occurrences of highlight in word
     while (start <= word.length) {
       final idx = word.indexOf(highlight, start);
       if (idx == -1) {
@@ -44,12 +110,9 @@ class _ExampleCardState extends State<ExampleCard> {
       if (idx > start) {
         spans.add(TextSpan(text: word.substring(start, idx)));
       }
-      // Expand to full grapheme cluster end by taking highlight + any following combining chars
       int end = idx + highlight.length;
-      // Collect any trailing combining Unicode characters (category Mn/Mc/Me)
       while (end < word.length) {
-        final cp = word.runes.elementAtOrNull(
-            word.substring(0, end).runes.length);
+        final cp = word.runes.elementAtOrNull(word.substring(0, end).runes.length);
         if (cp == null) break;
         final cat = _unicodeCategory(cp);
         if (cat == 'Mn' || cat == 'Mc' || cat == 'Me') {
@@ -60,19 +123,14 @@ class _ExampleCardState extends State<ExampleCard> {
       }
       spans.add(TextSpan(
         text: word.substring(idx, end),
-        style: const TextStyle(
-          color: Colors.red,
-          fontWeight: FontWeight.bold,
-        ),
+        style: const TextStyle(color: Colors.red, fontWeight: FontWeight.bold),
       ));
       start = end;
     }
     return spans;
   }
 
-  // Minimal Unicode category check for Bengali combining marks
   String _unicodeCategory(int codePoint) {
-    // Bengali combining marks range: U+0981–U+0983, U+09BC, U+09BE–U+09CD, U+09D7
     if ((codePoint >= 0x0981 && codePoint <= 0x0983) ||
         codePoint == 0x09BC ||
         (codePoint >= 0x09BE && codePoint <= 0x09CD) ||
@@ -85,43 +143,65 @@ class _ExampleCardState extends State<ExampleCard> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: Colors.grey.withValues(alpha: 0.07),
-        borderRadius: BorderRadius.circular(12),
+        color: Colors.orange.withValues(alpha: 0.06),
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: Colors.orange.withValues(alpha: 0.2)),
       ),
-      child: Row(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          // Image placeholder
-          Container(
-            width: 80,
-            height: 80,
-            decoration: BoxDecoration(
-              color: Colors.grey.withValues(alpha: 0.15),
-              borderRadius: BorderRadius.circular(8),
-            ),
-            child: Center(
-              child: Text(
-                widget.example.word,
-                style: const TextStyle(fontSize: 11, color: Colors.grey),
-                textAlign: TextAlign.center,
-              ),
-            ),
-          ),
-          const SizedBox(width: 16),
+          // Image area
           Expanded(
-            child: RichText(
-              text: TextSpan(
-                style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w500, color: Colors.black),
-                children: _buildHighlightedSpans(),
-              ),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+              child: _hasImage
+                  ? ClipRRect(
+                      borderRadius: BorderRadius.circular(12),
+                      child: Image.asset(
+                        'assets/images/${widget.example.image}',
+                        fit: BoxFit.contain,
+                      ),
+                    )
+                  : Container(
+                      decoration: BoxDecoration(
+                        color: Colors.orange.withValues(alpha: 0.1),
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: const Center(
+                        child: Icon(Icons.image_outlined, size: 48, color: Colors.orange),
+                      ),
+                    ),
             ),
           ),
-          if (_canPlay)
-            IconButton(
-              icon: const Icon(Icons.volume_up, color: Colors.orange, size: 28),
-              onPressed: () => AudioService.shared.play(widget.example.audio),
+
+          // Word + audio
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 8, 16),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Flexible(
+                  child: RichText(
+                    textAlign: TextAlign.center,
+                    text: TextSpan(
+                      style: const TextStyle(
+                        fontSize: 32,
+                        fontWeight: FontWeight.w600,
+                        color: Colors.black,
+                      ),
+                      children: _buildHighlightedSpans(),
+                    ),
+                  ),
+                ),
+                if (_canPlay)
+                  IconButton(
+                    icon: const Icon(Icons.volume_up, color: Colors.orange, size: 28),
+                    onPressed: () => AudioService.shared.play(widget.example.audio),
+                  ),
+              ],
             ),
+          ),
         ],
       ),
     );

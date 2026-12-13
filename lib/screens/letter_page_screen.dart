@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/letter.dart';
 import '../services/audio_service.dart';
-import '../widgets/example_card.dart';
+import '../widgets/example_card.dart' show ExampleCarousel;
 import '../widgets/trace_pad.dart';
 
 class LetterPageScreen extends StatelessWidget {
@@ -78,10 +78,7 @@ class _SingleLetterPageState extends State<_SingleLetterPage> {
             if (letter.examples.isNotEmpty) ...[
               const Text('Examples', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.grey)),
               const SizedBox(height: 12),
-              ...letter.examples.map((e) => Padding(
-                padding: const EdgeInsets.only(bottom: 10),
-                child: ExampleCard(example: e, highlight: letter.char),
-              )),
+              ExampleCarousel(examples: letter.examples, highlight: letter.char),
               const SizedBox(height: 24),
             ],
 
