@@ -57,7 +57,7 @@ class ContentsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 8),
-                const Text('কলমপাখি', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
+                const Text('হাতের লেখা', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
               ],
             ),
             const SizedBox(height: 24),
