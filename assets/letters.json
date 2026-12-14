@@ -119,7 +119,7 @@
       },
       {
         "word": "উঠান",
-        "image": "",
+        "image": "uthan.png",
         "audio": "words/uthan.m4a"
       },
       {
@@ -150,7 +150,7 @@
     "examples": [
       {
         "word": "ঋজু",
-        "image": "",
+        "image": "riju.png",
         "audio": "words/riju.m4a"
       }
     ]
