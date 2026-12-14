@@ -58,6 +58,8 @@ class AboutScreen extends StatelessWidget {
               _CreditRow(title: 'Research', detail: 'Google Translate', url: 'https://translate.google.com'),
               const SizedBox(height: 12),
               _CreditRow(title: 'AI Assistant', detail: 'Anthropic Claude', url: 'https://anthropic.com'),
+              const SizedBox(height: 12),
+              _CreditRow(title: 'Images', detail: 'Wikimedia Commons (CC)', url: 'https://commons.wikimedia.org'),
               const SizedBox(height: 24),
               const Divider(),
               const SizedBox(height: 16),

@@ -48,5 +48,3 @@ app.*.map.json
 .env
 *.env
 
-# Audio files (large binaries)
-assets/audio/
