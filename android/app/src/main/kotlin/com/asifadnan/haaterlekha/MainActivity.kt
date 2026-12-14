@@ -1,4 +1,4 @@
-package com.asifadnan.kolompakhi
+package com.asifadnan.haaterlekha
 
 import io.flutter.embedding.android.FlutterActivity
 
