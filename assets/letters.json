@@ -1,53 +1,1492 @@
 [
-  { "id": "o",   "char": "অ", "type": "vowel",     "audio": "letters/o.m4a",   "examples": [{ "word": "অজ",  "image": "oj.png",  "audio": "words/oj.m4a"  }, { "word": "অনল", "image": "onal.png", "audio": "words/onal.m4a" }] },
-  { "id": "aa",  "char": "আ", "type": "vowel",     "audio": "letters/aa.m4a",  "examples": [{ "word": "আম",  "image": "aam.png",  "audio": "words/aam.m4a"  }, { "word": "আনারস", "image": "anaros.png", "audio": "words/anaros.m4a" }] },
-  { "id": "i",   "char": "ই", "type": "vowel",     "audio": "letters/i.m4a",   "examples": [{ "word": "ইঁদুর", "image": "idur.png", "audio": "words/idur.m4a" }, { "word": "ইলিশ", "image": "ilish.png", "audio": "words/ilish.m4a" }] },
-  { "id": "ii",  "char": "ঈ", "type": "vowel",     "audio": "letters/ii.m4a",  "examples": [{ "word": "ঈগল", "image": "igol.png", "audio": "words/igol.m4a" }] },
-  { "id": "u",   "char": "উ", "type": "vowel",     "audio": "letters/u.m4a",   "examples": [{ "word": "উট",  "image": "ut.png",   "audio": "words/ut.m4a"   }, { "word": "উপল", "image": "upal.png", "audio": "words/upal.m4a" }] },
-  { "id": "uu",  "char": "ঊ", "type": "vowel",     "audio": "letters/uu.m4a",  "examples": [{ "word": "ঊষা", "image": "usha.png", "audio": "words/usha.m4a" }] },
-  { "id": "ri",  "char": "ঋ", "type": "vowel",     "audio": "letters/ri.m4a",  "examples": [{ "word": "ঋষি", "image": "rishi.png", "audio": "words/rishi.m4a" }] },
-  { "id": "e",   "char": "এ", "type": "vowel",     "audio": "letters/e.m4a",   "examples": [{ "word": "এলাচ", "image": "elach.png", "audio": "words/elach.m4a" }] },
-  { "id": "oi",  "char": "ঐ", "type": "vowel",     "audio": "letters/oi.m4a",  "examples": [{ "word": "ঐরাবত", "image": "oirabot.png", "audio": "words/oirabot.m4a" }] },
-  { "id": "oh",  "char": "ও", "type": "vowel",     "audio": "letters/oh.m4a",  "examples": [{ "word": "ওষুধ", "image": "oshud.png", "audio": "words/oshud.m4a" }] },
-  { "id": "ou",  "char": "ঔ", "type": "vowel",     "audio": "letters/ou.m4a",  "examples": [{ "word": "ঔষধ", "image": "oshod.png", "audio": "words/oshod.m4a" }] },
-
-  { "id": "ko",  "char": "ক", "type": "consonant", "audio": "letters/ko.m4a",  "examples": [{ "word": "কলা", "image": "kola.png", "audio": "words/kola.m4a" }, { "word": "কবুতর", "image": "kobutor.png", "audio": "words/kobutor.m4a" }] },
-  { "id": "kho", "char": "খ", "type": "consonant", "audio": "letters/kho.m4a", "examples": [{ "word": "খরগোশ", "image": "khorgosh.png", "audio": "words/khorgosh.m4a" }] },
-  { "id": "go",  "char": "গ", "type": "consonant", "audio": "letters/go.m4a",  "examples": [{ "word": "গরু", "image": "goru.png", "audio": "words/goru.m4a" }, { "word": "গাছ", "image": "gach.png", "audio": "words/gach.m4a" }] },
-  { "id": "gho", "char": "ঘ", "type": "consonant", "audio": "letters/gho.m4a", "examples": [{ "word": "ঘড়ি", "image": "ghori.png", "audio": "words/ghori.m4a" }] },
-  { "id": "ngo", "char": "ঙ", "type": "consonant", "audio": "letters/ngo.m4a", "examples": [{ "word": "বাঙালি", "image": "bangali.png", "audio": "words/bangali.m4a" }] },
-  { "id": "cho", "char": "চ", "type": "consonant", "audio": "letters/cho.m4a", "examples": [{ "word": "চাঁদ", "image": "chand.png", "audio": "words/chand.m4a" }, { "word": "চিল", "image": "chil.png", "audio": "words/chil.m4a" }] },
-  { "id": "chho","char": "ছ", "type": "consonant", "audio": "letters/chho.m4a","examples": [{ "word": "ছাগল", "image": "chagol.png", "audio": "words/chagol.m4a" }] },
-  { "id": "jo",  "char": "জ", "type": "consonant", "audio": "letters/jo.m4a",  "examples": [{ "word": "জাহাজ", "image": "jahaj.png", "audio": "words/jahaj.m4a" }, { "word": "জলপাই", "image": "jolpai.png", "audio": "words/jolpai.m4a" }] },
-  { "id": "jho", "char": "ঝ", "type": "consonant", "audio": "letters/jho.m4a", "examples": [{ "word": "ঝুড়ি", "image": "jhuri.png", "audio": "words/jhuri.m4a" }] },
-  { "id": "nyo", "char": "ঞ", "type": "consonant", "audio": "letters/nyo.m4a", "examples": [{ "word": "জ্ঞান", "image": "gyan.png", "audio": "words/gyan.m4a" }] },
-  { "id": "to_ret",  "char": "ট", "type": "consonant", "audio": "letters/to_ret.m4a",  "examples": [{ "word": "টমেটো", "image": "tometo.png", "audio": "words/tometo.m4a" }] },
-  { "id": "tho_ret", "char": "ঠ", "type": "consonant", "audio": "letters/tho_ret.m4a", "examples": [{ "word": "ঠোঁট", "image": "thot.png", "audio": "words/thot.m4a" }] },
-  { "id": "do_ret",  "char": "ড", "type": "consonant", "audio": "letters/do_ret.m4a",  "examples": [{ "word": "ডাক", "image": "dak.png", "audio": "words/dak.m4a" }, { "word": "ডিম", "image": "dim.png", "audio": "words/dim.m4a" }] },
-  { "id": "dho_ret", "char": "ঢ", "type": "consonant", "audio": "letters/dho_ret.m4a", "examples": [{ "word": "ঢোল", "image": "dhol.png", "audio": "words/dhol.m4a" }] },
-  { "id": "no_ret",  "char": "ণ", "type": "consonant", "audio": "letters/no_ret.m4a",  "examples": [{ "word": "মণি", "image": "moni.png", "audio": "words/moni.m4a" }] },
-  { "id": "to",  "char": "ত", "type": "consonant", "audio": "letters/to.m4a",  "examples": [{ "word": "তরমুজ", "image": "tormuj.png", "audio": "words/tormuj.m4a" }] },
-  { "id": "tho", "char": "থ", "type": "consonant", "audio": "letters/tho.m4a", "examples": [{ "word": "থালা", "image": "thala.png", "audio": "words/thala.m4a" }] },
-  { "id": "do",  "char": "দ", "type": "consonant", "audio": "letters/do.m4a",  "examples": [{ "word": "দাঁত", "image": "dant.png", "audio": "words/dant.m4a" }, { "word": "দই", "image": "doi.png", "audio": "words/doi.m4a" }] },
-  { "id": "dho", "char": "ধ", "type": "consonant", "audio": "letters/dho.m4a", "examples": [{ "word": "ধান", "image": "dhan.png", "audio": "words/dhan.m4a" }] },
-  { "id": "no",  "char": "ন", "type": "consonant", "audio": "letters/no.m4a",  "examples": [{ "word": "নদী", "image": "nodi.png", "audio": "words/nodi.m4a" }, { "word": "নারিকেল", "image": "narikel.png", "audio": "words/narikel.m4a" }] },
-  { "id": "po",  "char": "প", "type": "consonant", "audio": "letters/po.m4a",  "examples": [{ "word": "পাখি", "image": "pakhi.png", "audio": "words/pakhi.m4a" }, { "word": "পদ্ম", "image": "poddo.png", "audio": "words/poddo.m4a" }] },
-  { "id": "fo",  "char": "ফ", "type": "consonant", "audio": "letters/fo.m4a",  "examples": [{ "word": "ফুল", "image": "phul.png", "audio": "words/phul.m4a" }, { "word": "ফল", "image": "phol.png", "audio": "words/phol.m4a" }] },
-  { "id": "bo",  "char": "ব", "type": "consonant", "audio": "letters/bo.m4a",  "examples": [{ "word": "বাঘ", "image": "bagh.png", "audio": "words/bagh.m4a" }, { "word": "বই", "image": "boi.png", "audio": "words/boi.m4a" }] },
-  { "id": "bho", "char": "ভ", "type": "consonant", "audio": "letters/bho.m4a", "examples": [{ "word": "ভালুক", "image": "bhaluk.png", "audio": "words/bhaluk.m4a" }] },
-  { "id": "mo",  "char": "ম", "type": "consonant", "audio": "letters/mo.m4a",  "examples": [{ "word": "মাছ", "image": "mach.png", "audio": "words/mach.m4a" }, { "word": "মোরগ", "image": "morog.png", "audio": "words/morog.m4a" }] },
-  { "id": "yo",  "char": "য", "type": "consonant", "audio": "letters/yo.m4a",  "examples": [{ "word": "যন্ত্র", "image": "jontro.png", "audio": "words/jontro.m4a" }] },
-  { "id": "ro",  "char": "র", "type": "consonant", "audio": "letters/ro.m4a",  "examples": [{ "word": "রাজা", "image": "raja.png", "audio": "words/raja.m4a" }, { "word": "রুটি", "image": "ruti.png", "audio": "words/ruti.m4a" }] },
-  { "id": "lo",  "char": "ল", "type": "consonant", "audio": "letters/lo.m4a",  "examples": [{ "word": "লাউ", "image": "lau.png", "audio": "words/lau.m4a" }, { "word": "লিচু", "image": "lichu.png", "audio": "words/lichu.m4a" }] },
-  { "id": "sho", "char": "শ", "type": "consonant", "audio": "letters/sho.m4a", "examples": [{ "word": "শাপলা", "image": "shapla.png", "audio": "words/shapla.m4a" }] },
-  { "id": "sho_ret", "char": "ষ", "type": "consonant", "audio": "letters/sho_ret.m4a", "examples": [{ "word": "ষাঁড়", "image": "shar.png", "audio": "words/shar.m4a" }] },
-  { "id": "so",  "char": "স", "type": "consonant", "audio": "letters/so.m4a",  "examples": [{ "word": "সাপ", "image": "shap.png", "audio": "words/shap.m4a" }, { "word": "সিংহ", "image": "singho.png", "audio": "words/singho.m4a" }] },
-  { "id": "ho",  "char": "হ", "type": "consonant", "audio": "letters/ho.m4a",  "examples": [{ "word": "হাতি", "image": "hati.png", "audio": "words/hati.m4a" }, { "word": "হরিণ", "image": "horin.png", "audio": "words/horin.m4a" }] },
-  { "id": "ro_ret",  "char": "ড়", "type": "consonant", "audio": "letters/ro_ret.m4a",  "examples": [{ "word": "গাড়ি", "image": "gari.png", "audio": "words/gari.m4a" }] },
-  { "id": "rho_ret", "char": "ঢ়", "type": "consonant", "audio": "letters/rho_ret.m4a", "examples": [{ "word": "ঢেঁড়স", "image": "dheros.png", "audio": "words/dheros.m4a" }] },
-  { "id": "yo2", "char": "য়", "type": "consonant", "audio": "letters/yo2.m4a", "examples": [{ "word": "যায়", "image": "jay.png", "audio": "words/jay.m4a" }] },
-  { "id": "kto", "char": "ৎ", "type": "consonant", "audio": "letters/kto.m4a", "examples": [{ "word": "উৎসব", "image": "utshob.png", "audio": "words/utshob.m4a" }] },
-  { "id": "ng",  "char": "ং", "type": "consonant", "audio": "letters/ng.m4a",  "examples": [{ "word": "রং", "image": "rong.png", "audio": "words/rong.m4a" }] },
-  { "id": "h2",  "char": "ঃ", "type": "consonant", "audio": "letters/h2.m4a",  "examples": [{ "word": "দুঃখ", "image": "dukkho.png", "audio": "words/dukkho.m4a" }] },
-  { "id": "nn",  "char": "ঁ", "type": "consonant", "audio": "letters/nn.m4a",  "examples": [{ "word": "চাঁদ", "image": "chand.png", "audio": "words/chand.m4a" }] }
+  {
+    "id": "o",
+    "char": "অ",
+    "type": "vowel",
+    "audio": "letters/o.m4a",
+    "examples": [
+      {
+        "word": "অশ্ব",
+        "image": "oshb.png",
+        "audio": "words/oshb.m4a"
+      },
+      {
+        "word": "অজগর",
+        "image": "ojgr.png",
+        "audio": "words/ojgr.m4a"
+      },
+      {
+        "word": "অলি",
+        "image": "oli.png",
+        "audio": "words/oli.m4a"
+      }
+    ]
+  },
+  {
+    "id": "aa",
+    "char": "আ",
+    "type": "vowel",
+    "audio": "letters/aa.m4a",
+    "examples": [
+      {
+        "word": "আম",
+        "image": "aam.png",
+        "audio": "words/aam.m4a"
+      },
+      {
+        "word": "আনারস",
+        "image": "anaros.png",
+        "audio": "words/anaros.m4a"
+      },
+      {
+        "word": "আতা",
+        "image": "ata.png",
+        "audio": "words/ata.m4a"
+      },
+      {
+        "word": "আলোয়ান",
+        "image": "aloyan.png",
+        "audio": "words/aloyan.m4a"
+      },
+      {
+        "word": "আলো",
+        "image": "alo.png",
+        "audio": "words/alo.m4a"
+      }
+    ]
+  },
+  {
+    "id": "i",
+    "char": "ই",
+    "type": "vowel",
+    "audio": "letters/i.m4a",
+    "examples": [
+      {
+        "word": "ইলিশ",
+        "image": "ilish.png",
+        "audio": "words/ilish.m4a"
+      },
+      {
+        "word": "ইমারত",
+        "image": "imart.png",
+        "audio": "words/imart.m4a"
+      },
+      {
+        "word": "ইস্টিশন",
+        "image": "istishn.png",
+        "audio": "words/istishn.m4a"
+      },
+      {
+        "word": "বই",
+        "image": "boi.png",
+        "audio": "words/boi.m4a"
+      },
+      {
+        "word": "ইট",
+        "image": "it.png",
+        "audio": "words/it.m4a"
+      },
+      {
+        "word": "ইঁদুর",
+        "image": "idur.png",
+        "audio": "words/idur.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ii",
+    "char": "ঈ",
+    "type": "vowel",
+    "audio": "letters/ii.m4a",
+    "examples": [
+      {
+        "word": "ঈগল",
+        "image": "igol.png",
+        "audio": "words/igol.m4a"
+      }
+    ]
+  },
+  {
+    "id": "u",
+    "char": "উ",
+    "type": "vowel",
+    "audio": "letters/u.m4a",
+    "examples": [
+      {
+        "word": "উট",
+        "image": "ut.png",
+        "audio": "words/ut.m4a"
+      },
+      {
+        "word": "উঠান",
+        "image": "",
+        "audio": "words/uthan.m4a"
+      },
+      {
+        "word": "উদ বেড়াল",
+        "image": "ud_bedal.png",
+        "audio": "words/ud_bedal.m4a"
+      }
+    ]
+  },
+  {
+    "id": "uu",
+    "char": "ঊ",
+    "type": "vowel",
+    "audio": "letters/uu.m4a",
+    "examples": [
+      {
+        "word": "ঊষা",
+        "image": "usha.png",
+        "audio": "words/usha.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ri",
+    "char": "ঋ",
+    "type": "vowel",
+    "audio": "letters/ri.m4a",
+    "examples": [
+      {
+        "word": "ঋজু",
+        "image": "",
+        "audio": "words/riju.m4a"
+      }
+    ]
+  },
+  {
+    "id": "e",
+    "char": "এ",
+    "type": "vowel",
+    "audio": "letters/e.m4a",
+    "examples": [
+      {
+        "word": "এলাচি",
+        "image": "elachi.png",
+        "audio": "words/elachi.m4a"
+      }
+    ]
+  },
+  {
+    "id": "oi",
+    "char": "ঐ",
+    "type": "vowel",
+    "audio": "letters/oi.m4a",
+    "examples": [
+      {
+        "word": "ঐরাবত",
+        "image": "oirabot.png",
+        "audio": "words/oirabot.m4a"
+      }
+    ]
+  },
+  {
+    "id": "oh",
+    "char": "ও",
+    "type": "vowel",
+    "audio": "letters/oh.m4a",
+    "examples": [
+      {
+        "word": "ওষুধ",
+        "image": "oshud.png",
+        "audio": "words/oshud.m4a"
+      },
+      {
+        "word": "ওল",
+        "image": "ol.png",
+        "audio": "words/ol.m4a"
+      },
+      {
+        "word": "ওরাংওটাং",
+        "image": "orangotang.png",
+        "audio": "words/orangotang.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ou",
+    "char": "ঔ",
+    "type": "vowel",
+    "audio": "letters/ou.m4a",
+    "examples": [
+      {
+        "word": "ঔষধ",
+        "image": "oshod.png",
+        "audio": "words/oshod.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ko",
+    "char": "ক",
+    "type": "consonant",
+    "audio": "letters/ko.m4a",
+    "examples": [
+      {
+        "word": "কলা",
+        "image": "kola.png",
+        "audio": "words/kola.m4a"
+      },
+      {
+        "word": "কবুতর",
+        "image": "kobutor.png",
+        "audio": "words/kobutor.m4a"
+      },
+      {
+        "word": "কান",
+        "image": "kan.png",
+        "audio": "words/kan.m4a"
+      },
+      {
+        "word": "কাক",
+        "image": "kak.png",
+        "audio": "words/kak.m4a"
+      },
+      {
+        "word": "বক",
+        "image": "bk.png",
+        "audio": "words/bk.m4a"
+      },
+      {
+        "word": "বকুল ফুল",
+        "image": "bkul_ful.png",
+        "audio": "words/bkul_ful.m4a"
+      },
+      {
+        "word": "চাকা",
+        "image": "chaka.png",
+        "audio": "words/chaka.m4a"
+      },
+      {
+        "word": "কাপ",
+        "image": "kap.png",
+        "audio": "words/kap.m4a"
+      }
+    ]
+  },
+  {
+    "id": "kho",
+    "char": "খ",
+    "type": "consonant",
+    "audio": "letters/kho.m4a",
+    "examples": [
+      {
+        "word": "খরগোশ",
+        "image": "khorgosh.png",
+        "audio": "words/khorgosh.m4a"
+      },
+      {
+        "word": "পাখি",
+        "image": "pakhi.png",
+        "audio": "words/pakhi.m4a"
+      },
+      {
+        "word": "খেলনা",
+        "image": "khelna.png",
+        "audio": "words/khelna.m4a"
+      },
+      {
+        "word": "খড়",
+        "image": "khd.png",
+        "audio": "words/khd.m4a"
+      },
+      {
+        "word": "খেজুর",
+        "image": "khejur.png",
+        "audio": "words/khejur.m4a"
+      },
+      {
+        "word": "চোখ",
+        "image": "chokh.png",
+        "audio": "words/chokh.m4a"
+      }
+    ]
+  },
+  {
+    "id": "go",
+    "char": "গ",
+    "type": "consonant",
+    "audio": "letters/go.m4a",
+    "examples": [
+      {
+        "word": "গরু",
+        "image": "goru.png",
+        "audio": "words/goru.m4a"
+      },
+      {
+        "word": "গয়না",
+        "image": "gyna.png",
+        "audio": "words/gyna.m4a"
+      },
+      {
+        "word": "গাড়ি",
+        "image": "gari.png",
+        "audio": "words/gari.m4a"
+      },
+      {
+        "word": "ছাগল",
+        "image": "chagol.png",
+        "audio": "words/chagol.m4a"
+      },
+      {
+        "word": "গিটার",
+        "image": "gitar.png",
+        "audio": "words/gitar.m4a"
+      },
+      {
+        "word": "পাগড়ি",
+        "image": "pagdi.png",
+        "audio": "words/pagdi.m4a"
+      }
+    ]
+  },
+  {
+    "id": "gho",
+    "char": "ঘ",
+    "type": "consonant",
+    "audio": "letters/gho.m4a",
+    "examples": [
+      {
+        "word": "ঘোড়া",
+        "image": "ghoda.png",
+        "audio": "words/ghoda.m4a"
+      },
+      {
+        "word": "ঘড়ি",
+        "image": "ghori.png",
+        "audio": "words/ghori.m4a"
+      },
+      {
+        "word": "বাঘ",
+        "image": "bagh.png",
+        "audio": "words/bagh.m4a"
+      },
+      {
+        "word": "ঘন্টা",
+        "image": "ghnta.png",
+        "audio": "words/ghnta.m4a"
+      },
+      {
+        "word": "ঘাস",
+        "image": "ghas.png",
+        "audio": "words/ghas.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ngo",
+    "char": "ঙ",
+    "type": "consonant",
+    "audio": "letters/ngo.m4a",
+    "examples": [
+      {
+        "word": "ব্যাঙ",
+        "image": "byang.png",
+        "audio": "words/byang.m4a"
+      },
+      {
+        "word": "ঝিঙে",
+        "image": "jhinge.png",
+        "audio": "words/jhinge.m4a"
+      },
+      {
+        "word": "ফিঙে পাখি",
+        "image": "finge_pakhi.png",
+        "audio": "words/finge_pakhi.m4a"
+      }
+    ]
+  },
+  {
+    "id": "cho",
+    "char": "চ",
+    "type": "consonant",
+    "audio": "letters/cho.m4a",
+    "examples": [
+      {
+        "word": "চশমা",
+        "image": "chshma.png",
+        "audio": "words/chshma.m4a"
+      },
+      {
+        "word": "চৌকি",
+        "image": "chouki.png",
+        "audio": "words/chouki.m4a"
+      },
+      {
+        "word": "চেয়ার",
+        "image": "cheyar.png",
+        "audio": "words/cheyar.m4a"
+      },
+      {
+        "word": "চাঁদ",
+        "image": "chand.png",
+        "audio": "words/chand.m4a"
+      },
+      {
+        "word": "চোখ",
+        "image": "chokh.png",
+        "audio": "words/chokh.m4a"
+      },
+      {
+        "word": "চাকা",
+        "image": "chaka.png",
+        "audio": "words/chaka.m4a"
+      }
+    ]
+  },
+  {
+    "id": "chho",
+    "char": "ছ",
+    "type": "consonant",
+    "audio": "letters/chho.m4a",
+    "examples": [
+      {
+        "word": "ছাতা",
+        "image": "chhata.png",
+        "audio": "words/chhata.m4a"
+      },
+      {
+        "word": "ছাগল",
+        "image": "chagol.png",
+        "audio": "words/chagol.m4a"
+      },
+      {
+        "word": "গাছ",
+        "image": "gach.png",
+        "audio": "words/gach.m4a"
+      },
+      {
+        "word": "মাছ",
+        "image": "mach.png",
+        "audio": "words/mach.m4a"
+      },
+      {
+        "word": "ছবি",
+        "image": "chhbi.png",
+        "audio": "words/chhbi.m4a"
+      },
+      {
+        "word": "ছিপ",
+        "image": "chhip.png",
+        "audio": "words/chhip.m4a"
+      }
+    ]
+  },
+  {
+    "id": "jo",
+    "char": "জ",
+    "type": "consonant",
+    "audio": "letters/jo.m4a",
+    "examples": [
+      {
+        "word": "জামা",
+        "image": "jama.png",
+        "audio": "words/jama.m4a"
+      },
+      {
+        "word": "জাম",
+        "image": "jam.png",
+        "audio": "words/jam.m4a"
+      },
+      {
+        "word": "জুতা",
+        "image": "juta.png",
+        "audio": "words/juta.m4a"
+      },
+      {
+        "word": "জাহাজ",
+        "image": "jahaj.png",
+        "audio": "words/jahaj.m4a"
+      },
+      {
+        "word": "জগ",
+        "image": "jg.png",
+        "audio": "words/jg.m4a"
+      }
+    ]
+  },
+  {
+    "id": "jho",
+    "char": "ঝ",
+    "type": "consonant",
+    "audio": "letters/jho.m4a",
+    "examples": [
+      {
+        "word": "ঝরণা",
+        "image": "jhrna.png",
+        "audio": "words/jhrna.m4a"
+      },
+      {
+        "word": "ঝুড়ি",
+        "image": "jhuri.png",
+        "audio": "words/jhuri.m4a"
+      },
+      {
+        "word": "ঝাড়ু",
+        "image": "jhadu.png",
+        "audio": "words/jhadu.m4a"
+      },
+      {
+        "word": "ঝান্ডা",
+        "image": "jhanda.png",
+        "audio": "words/jhanda.m4a"
+      },
+      {
+        "word": "ঝুনঝুনি",
+        "image": "jhunjhuni.png",
+        "audio": "words/jhunjhuni.m4a"
+      }
+    ]
+  },
+  {
+    "id": "nyo",
+    "char": "ঞ",
+    "type": "consonant",
+    "audio": "letters/nyo.m4a",
+    "examples": [
+      {
+        "word": "মিঞা",
+        "image": "",
+        "audio": "words/minya.m4a"
+      }
+    ]
+  },
+  {
+    "id": "to_ret",
+    "char": "ট",
+    "type": "consonant",
+    "audio": "letters/to_ret.m4a",
+    "examples": [
+      {
+        "word": "টমেটো",
+        "image": "tometo.png",
+        "audio": "words/tometo.m4a"
+      },
+      {
+        "word": "টগর ফুল",
+        "image": "tgr_ful.png",
+        "audio": "words/tgr_ful.m4a"
+      },
+      {
+        "word": "টিয়ে পাখি",
+        "image": "tiye_pakhi.png",
+        "audio": "words/tiye_pakhi.m4a"
+      },
+      {
+        "word": "টেলিভিশন",
+        "image": "telibhishn.png",
+        "audio": "words/telibhishn.m4a"
+      },
+      {
+        "word": "টেবিল",
+        "image": "tebil.png",
+        "audio": "words/tebil.m4a"
+      }
+    ]
+  },
+  {
+    "id": "tho_ret",
+    "char": "ঠ",
+    "type": "consonant",
+    "audio": "letters/tho_ret.m4a",
+    "examples": [
+      {
+        "word": "ঠোঙা",
+        "image": "thonga.png",
+        "audio": "words/thonga.m4a"
+      },
+      {
+        "word": "কাঠ",
+        "image": "kath.png",
+        "audio": "words/kath.m4a"
+      },
+      {
+        "word": "কাঠি",
+        "image": "kathi.png",
+        "audio": "words/kathi.m4a"
+      },
+      {
+        "word": "ঠেলাগাড়ি",
+        "image": "thelagadi.png",
+        "audio": "words/thelagadi.m4a"
+      },
+      {
+        "word": "লাঠি",
+        "image": "lathi.png",
+        "audio": "words/lathi.m4a"
+      }
+    ]
+  },
+  {
+    "id": "do_ret",
+    "char": "ড",
+    "type": "consonant",
+    "audio": "letters/do_ret.m4a",
+    "examples": [
+      {
+        "word": "ডিম",
+        "image": "dim.png",
+        "audio": "words/dim.m4a"
+      },
+      {
+        "word": "ডালা",
+        "image": "dala.png",
+        "audio": "words/dala.m4a"
+      },
+      {
+        "word": "ডিঙ্গি নৌকা",
+        "image": "dinggi_nouka.png",
+        "audio": "words/dinggi_nouka.m4a"
+      },
+      {
+        "word": "ডালিম",
+        "image": "dalim.png",
+        "audio": "words/dalim.m4a"
+      },
+      {
+        "word": "ডাব",
+        "image": "dab.png",
+        "audio": "words/dab.m4a"
+      },
+      {
+        "word": "ডাঙ্গা",
+        "image": "dangga.png",
+        "audio": "words/dangga.m4a"
+      }
+    ]
+  },
+  {
+    "id": "dho_ret",
+    "char": "ঢ",
+    "type": "consonant",
+    "audio": "letters/dho_ret.m4a",
+    "examples": [
+      {
+        "word": "ঢাক",
+        "image": "dhak.png",
+        "audio": "words/dhak.m4a"
+      },
+      {
+        "word": "ঢোল",
+        "image": "dhol.png",
+        "audio": "words/dhol.m4a"
+      },
+      {
+        "word": "ঢাকনা",
+        "image": "dhakna.png",
+        "audio": "words/dhakna.m4a"
+      },
+      {
+        "word": "ঢেঁকি",
+        "image": "dhenki.png",
+        "audio": "words/dhenki.m4a"
+      }
+    ]
+  },
+  {
+    "id": "no_ret",
+    "char": "ণ",
+    "type": "consonant",
+    "audio": "letters/no_ret.m4a",
+    "examples": [
+      {
+        "word": "হরিণ",
+        "image": "horin.png",
+        "audio": "words/horin.m4a"
+      },
+      {
+        "word": "বীণা",
+        "image": "bina.png",
+        "audio": "words/bina.m4a"
+      }
+    ]
+  },
+  {
+    "id": "to",
+    "char": "ত",
+    "type": "consonant",
+    "audio": "letters/to.m4a",
+    "examples": [
+      {
+        "word": "তরমুজ",
+        "image": "tormuj.png",
+        "audio": "words/tormuj.m4a"
+      },
+      {
+        "word": "তোয়ালে",
+        "image": "toyale.png",
+        "audio": "words/toyale.m4a"
+      },
+      {
+        "word": "আতা",
+        "image": "ata.png",
+        "audio": "words/ata.m4a"
+      },
+      {
+        "word": "তোতা পাখি",
+        "image": "tota_pakhi.png",
+        "audio": "words/tota_pakhi.m4a"
+      },
+      {
+        "word": "বালতি",
+        "image": "balti.png",
+        "audio": "words/balti.m4a"
+      },
+      {
+        "word": "পাতা",
+        "image": "pata.png",
+        "audio": "words/pata.m4a"
+      },
+      {
+        "word": "ছাতা",
+        "image": "chhata.png",
+        "audio": "words/chhata.m4a"
+      },
+      {
+        "word": "বোতল",
+        "image": "botl.png",
+        "audio": "words/botl.m4a"
+      },
+      {
+        "word": "তীর",
+        "image": "tir.png",
+        "audio": "words/tir.m4a"
+      }
+    ]
+  },
+  {
+    "id": "tho",
+    "char": "থ",
+    "type": "consonant",
+    "audio": "letters/tho.m4a",
+    "examples": [
+      {
+        "word": "থালা",
+        "image": "thala.png",
+        "audio": "words/thala.m4a"
+      },
+      {
+        "word": "থলে",
+        "image": "thle.png",
+        "audio": "words/thle.m4a"
+      },
+      {
+        "word": "মাথা",
+        "image": "",
+        "audio": "words/matha.m4a"
+      },
+      {
+        "word": "কাঁথা",
+        "image": "kantha.png",
+        "audio": "words/kantha.m4a"
+      }
+    ]
+  },
+  {
+    "id": "do",
+    "char": "দ",
+    "type": "consonant",
+    "audio": "letters/do.m4a",
+    "examples": [
+      {
+        "word": "দাঁত",
+        "image": "dant.png",
+        "audio": "words/dant.m4a"
+      },
+      {
+        "word": "দীঘি",
+        "image": "",
+        "audio": "words/dighi.m4a"
+      },
+      {
+        "word": "দুল",
+        "image": "dul.png",
+        "audio": "words/dul.m4a"
+      },
+      {
+        "word": "দোলনা",
+        "image": "dolna.png",
+        "audio": "words/dolna.m4a"
+      },
+      {
+        "word": "দেয়াল",
+        "image": "deyal.png",
+        "audio": "words/deyal.m4a"
+      },
+      {
+        "word": "দোয়েল",
+        "image": "doyel.png",
+        "audio": "words/doyel.m4a"
+      },
+      {
+        "word": "চাঁদ",
+        "image": "chand.png",
+        "audio": "words/chand.m4a"
+      },
+      {
+        "word": "দরজা",
+        "image": "drja.png",
+        "audio": "words/drja.m4a"
+      }
+    ]
+  },
+  {
+    "id": "dho",
+    "char": "ধ",
+    "type": "consonant",
+    "audio": "letters/dho.m4a",
+    "examples": [
+      {
+        "word": "ধনেশ পাখি",
+        "image": "dhnesh_pakhi.png",
+        "audio": "words/dhnesh_pakhi.m4a"
+      },
+      {
+        "word": "ধান",
+        "image": "dhan.png",
+        "audio": "words/dhan.m4a"
+      },
+      {
+        "word": "গাধা",
+        "image": "gadha.png",
+        "audio": "words/gadha.m4a"
+      },
+      {
+        "word": "ধনুক",
+        "image": "dhnuk.png",
+        "audio": "words/dhnuk.m4a"
+      },
+      {
+        "word": "ওষুধ",
+        "image": "oshud.png",
+        "audio": "words/oshud.m4a"
+      }
+    ]
+  },
+  {
+    "id": "no",
+    "char": "ন",
+    "type": "consonant",
+    "audio": "letters/no.m4a",
+    "examples": [
+      {
+        "word": "কান",
+        "image": "kan.png",
+        "audio": "words/kan.m4a"
+      },
+      {
+        "word": "নাক",
+        "image": "nak.png",
+        "audio": "words/nak.m4a"
+      },
+      {
+        "word": "নদী",
+        "image": "nodi.png",
+        "audio": "words/nodi.m4a"
+      },
+      {
+        "word": "নারকেল",
+        "image": "narkel.png",
+        "audio": "words/narkel.m4a"
+      },
+      {
+        "word": "নৌকা",
+        "image": "nouka.png",
+        "audio": "words/nouka.m4a"
+      },
+      {
+        "word": "দোলনা",
+        "image": "dolna.png",
+        "audio": "words/dolna.m4a"
+      }
+    ]
+  },
+  {
+    "id": "po",
+    "char": "প",
+    "type": "consonant",
+    "audio": "letters/po.m4a",
+    "examples": [
+      {
+        "word": "পাখি",
+        "image": "pakhi.png",
+        "audio": "words/pakhi.m4a"
+      },
+      {
+        "word": "পদ্ম",
+        "image": "poddo.png",
+        "audio": "words/poddo.m4a"
+      },
+      {
+        "word": "পেপে",
+        "image": "pepe.png",
+        "audio": "words/pepe.m4a"
+      },
+      {
+        "word": "পেয়ারা",
+        "image": "peyara.png",
+        "audio": "words/peyara.m4a"
+      },
+      {
+        "word": "পাহাড়",
+        "image": "pahad.png",
+        "audio": "words/pahad.m4a"
+      },
+      {
+        "word": "পাতা",
+        "image": "pata.png",
+        "audio": "words/pata.m4a"
+      }
+    ]
+  },
+  {
+    "id": "fo",
+    "char": "ফ",
+    "type": "consonant",
+    "audio": "letters/fo.m4a",
+    "examples": [
+      {
+        "word": "ফুল",
+        "image": "phul.png",
+        "audio": "words/phul.m4a"
+      },
+      {
+        "word": "ফড়িং",
+        "image": "fding.png",
+        "audio": "words/fding.m4a"
+      },
+      {
+        "word": "বরফ",
+        "image": "brf.png",
+        "audio": "words/brf.m4a"
+      },
+      {
+        "word": "ফিতা",
+        "image": "fita.png",
+        "audio": "words/fita.m4a"
+      },
+      {
+        "word": "সোফা",
+        "image": "sofa.png",
+        "audio": "words/sofa.m4a"
+      }
+    ]
+  },
+  {
+    "id": "bo",
+    "char": "ব",
+    "type": "consonant",
+    "audio": "letters/bo.m4a",
+    "examples": [
+      {
+        "word": "বাঘ",
+        "image": "bagh.png",
+        "audio": "words/bagh.m4a"
+      },
+      {
+        "word": "বই",
+        "image": "boi.png",
+        "audio": "words/boi.m4a"
+      },
+      {
+        "word": "বল",
+        "image": "bl.png",
+        "audio": "words/bl.m4a"
+      },
+      {
+        "word": "বাড়ি",
+        "image": "badi.png",
+        "audio": "words/badi.m4a"
+      },
+      {
+        "word": "বিড়াল",
+        "image": "bidal.png",
+        "audio": "words/bidal.m4a"
+      },
+      {
+        "word": "বেজি",
+        "image": "beji.png",
+        "audio": "words/beji.m4a"
+      },
+      {
+        "word": "বালতি",
+        "image": "balti.png",
+        "audio": "words/balti.m4a"
+      },
+      {
+        "word": "বোতল",
+        "image": "botl.png",
+        "audio": "words/botl.m4a"
+      }
+    ]
+  },
+  {
+    "id": "bho",
+    "char": "ভ",
+    "type": "consonant",
+    "audio": "letters/bho.m4a",
+    "examples": [
+      {
+        "word": "ভালুক",
+        "image": "bhaluk.png",
+        "audio": "words/bhaluk.m4a"
+      },
+      {
+        "word": "ভেড়া",
+        "image": "bheda.png",
+        "audio": "words/bheda.m4a"
+      },
+      {
+        "word": "ভূট্টা",
+        "image": "bhutta.png",
+        "audio": "words/bhutta.m4a"
+      },
+      {
+        "word": "টেলিভিশন",
+        "image": "telibhishn.png",
+        "audio": "words/telibhishn.m4a"
+      },
+      {
+        "word": "ভাত",
+        "image": "bhat.png",
+        "audio": "words/bhat.m4a"
+      }
+    ]
+  },
+  {
+    "id": "mo",
+    "char": "ম",
+    "type": "consonant",
+    "audio": "letters/mo.m4a",
+    "examples": [
+      {
+        "word": "মাছ",
+        "image": "mach.png",
+        "audio": "words/mach.m4a"
+      },
+      {
+        "word": "মোরগ",
+        "image": "morog.png",
+        "audio": "words/morog.m4a"
+      },
+      {
+        "word": "মৌমাছি",
+        "image": "moumachhi.png",
+        "audio": "words/moumachhi.m4a"
+      },
+      {
+        "word": "চশমা",
+        "image": "chshma.png",
+        "audio": "words/chshma.m4a"
+      },
+      {
+        "word": "মগ",
+        "image": "mg.png",
+        "audio": "words/mg.m4a"
+      },
+      {
+        "word": "আম",
+        "image": "aam.png",
+        "audio": "words/aam.m4a"
+      }
+    ]
+  },
+  {
+    "id": "yo",
+    "char": "য",
+    "type": "consonant",
+    "audio": "letters/yo.m4a",
+    "examples": [
+      {
+        "word": "যন্ত্র",
+        "image": "jontro.png",
+        "audio": "words/jontro.m4a"
+      },
+      {
+        "word": "যাঁতা",
+        "image": "",
+        "audio": "words/yanta.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ro",
+    "char": "র",
+    "type": "consonant",
+    "audio": "letters/ro.m4a",
+    "examples": [
+      {
+        "word": "রুটি",
+        "image": "ruti.png",
+        "audio": "words/ruti.m4a"
+      },
+      {
+        "word": "পেয়ারা",
+        "image": "peyara.png",
+        "audio": "words/peyara.m4a"
+      },
+      {
+        "word": "রিকসা",
+        "image": "riksa.png",
+        "audio": "words/riksa.m4a"
+      },
+      {
+        "word": "বরফ",
+        "image": "brf.png",
+        "audio": "words/brf.m4a"
+      },
+      {
+        "word": "রেলগাড়ি",
+        "image": "relgadi.png",
+        "audio": "words/relgadi.m4a"
+      },
+      {
+        "word": "দরজা",
+        "image": "drja.png",
+        "audio": "words/drja.m4a"
+      }
+    ]
+  },
+  {
+    "id": "lo",
+    "char": "ল",
+    "type": "consonant",
+    "audio": "letters/lo.m4a",
+    "examples": [
+      {
+        "word": "লিচু",
+        "image": "lichu.png",
+        "audio": "words/lichu.m4a"
+      },
+      {
+        "word": "লেবু",
+        "image": "lebu.png",
+        "audio": "words/lebu.m4a"
+      },
+      {
+        "word": "লাউ",
+        "image": "lau.png",
+        "audio": "words/lau.m4a"
+      },
+      {
+        "word": "টেলিভিশন",
+        "image": "telibhishn.png",
+        "audio": "words/telibhishn.m4a"
+      },
+      {
+        "word": "বালতি",
+        "image": "balti.png",
+        "audio": "words/balti.m4a"
+      },
+      {
+        "word": "দোলনা",
+        "image": "dolna.png",
+        "audio": "words/dolna.m4a"
+      },
+      {
+        "word": "জানালা",
+        "image": "janala.png",
+        "audio": "words/janala.m4a"
+      }
+    ]
+  },
+  {
+    "id": "sho",
+    "char": "শ",
+    "type": "consonant",
+    "audio": "letters/sho.m4a",
+    "examples": [
+      {
+        "word": "শাপলা",
+        "image": "shapla.png",
+        "audio": "words/shapla.m4a"
+      },
+      {
+        "word": "বাঁশ",
+        "image": "bansh.png",
+        "audio": "words/bansh.m4a"
+      },
+      {
+        "word": "বাঁশি",
+        "image": "banshi.png",
+        "audio": "words/banshi.m4a"
+      },
+      {
+        "word": "শসা",
+        "image": "shsa.png",
+        "audio": "words/shsa.m4a"
+      },
+      {
+        "word": "শিং",
+        "image": "shing.png",
+        "audio": "words/shing.m4a"
+      }
+    ]
+  },
+  {
+    "id": "sho_ret",
+    "char": "ষ",
+    "type": "consonant",
+    "audio": "letters/sho_ret.m4a",
+    "examples": [
+      {
+        "word": "ষাঁড়",
+        "image": "shar.png",
+        "audio": "words/shar.m4a"
+      },
+      {
+        "word": "চাষি",
+        "image": "chashi.png",
+        "audio": "words/chashi.m4a"
+      }
+    ]
+  },
+  {
+    "id": "so",
+    "char": "স",
+    "type": "consonant",
+    "audio": "letters/so.m4a",
+    "examples": [
+      {
+        "word": "সিংহ",
+        "image": "singho.png",
+        "audio": "words/singho.m4a"
+      },
+      {
+        "word": "সাগর",
+        "image": "",
+        "audio": "words/sagr.m4a"
+      },
+      {
+        "word": "সাপ",
+        "image": "shap.png",
+        "audio": "words/shap.m4a"
+      },
+      {
+        "word": "শসা",
+        "image": "shsa.png",
+        "audio": "words/shsa.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ho",
+    "char": "হ",
+    "type": "consonant",
+    "audio": "letters/ho.m4a",
+    "examples": [
+      {
+        "word": "হাতি",
+        "image": "hati.png",
+        "audio": "words/hati.m4a"
+      },
+      {
+        "word": "হরিণ",
+        "image": "horin.png",
+        "audio": "words/horin.m4a"
+      },
+      {
+        "word": "সিংহ",
+        "image": "singho.png",
+        "audio": "words/singho.m4a"
+      },
+      {
+        "word": "পাহাড়",
+        "image": "pahad.png",
+        "audio": "words/pahad.m4a"
+      },
+      {
+        "word": "হীরা",
+        "image": "hira.png",
+        "audio": "words/hira.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ro_ret",
+    "char": "ড়",
+    "type": "consonant",
+    "audio": "letters/ro_ret.m4a",
+    "examples": [
+      {
+        "word": "পাগড়ি",
+        "image": "pagdi.png",
+        "audio": "words/pagdi.m4a"
+      },
+      {
+        "word": "গাড়ি",
+        "image": "gari.png",
+        "audio": "words/gari.m4a"
+      },
+      {
+        "word": "বাড়ি",
+        "image": "badi.png",
+        "audio": "words/badi.m4a"
+      },
+      {
+        "word": "পাহাড়",
+        "image": "pahad.png",
+        "audio": "words/pahad.m4a"
+      },
+      {
+        "word": "ঘড়ি",
+        "image": "ghori.png",
+        "audio": "words/ghori.m4a"
+      },
+      {
+        "word": "ঘোড়া",
+        "image": "ghoda.png",
+        "audio": "words/ghoda.m4a"
+      },
+      {
+        "word": "ফড়িং",
+        "image": "fding.png",
+        "audio": "words/fding.m4a"
+      }
+    ]
+  },
+  {
+    "id": "rho_ret",
+    "char": "ঢ়",
+    "type": "consonant",
+    "audio": "letters/rho_ret.m4a",
+    "examples": [
+      {
+        "word": "ঢেঁড়স",
+        "image": "dheros.png",
+        "audio": "words/dheros.m4a"
+      },
+      {
+        "word": "বাঘ ঢাঁসা",
+        "image": "bagh_dhansa.png",
+        "audio": "words/bagh_dhansa.m4a"
+      }
+    ]
+  },
+  {
+    "id": "yo2",
+    "char": "য়",
+    "type": "consonant",
+    "audio": "letters/yo2.m4a",
+    "examples": [
+      {
+        "word": "গয়াল",
+        "image": "gyal.png",
+        "audio": "words/gyal.m4a"
+      },
+      {
+        "word": "ময়াল",
+        "image": "myal.png",
+        "audio": "words/myal.m4a"
+      },
+      {
+        "word": "পেয়ারা",
+        "image": "peyara.png",
+        "audio": "words/peyara.m4a"
+      },
+      {
+        "word": "চেয়ার",
+        "image": "cheyar.png",
+        "audio": "words/cheyar.m4a"
+      },
+      {
+        "word": "পায়রা",
+        "image": "payra.png",
+        "audio": "words/payra.m4a"
+      }
+    ]
+  },
+  {
+    "id": "kto",
+    "char": "ৎ",
+    "type": "consonant",
+    "audio": "letters/kto.m4a",
+    "examples": [
+      {
+        "word": "উৎসব",
+        "image": "utshob.png",
+        "audio": "words/utshob.m4a"
+      },
+      {
+        "word": "মহৎ",
+        "image": "",
+        "audio": "words/mht.m4a"
+      },
+      {
+        "word": "হঠাৎ",
+        "image": "",
+        "audio": "words/hthat.m4a"
+      }
+    ]
+  },
+  {
+    "id": "ng",
+    "char": "ং",
+    "type": "consonant",
+    "audio": "letters/ng.m4a",
+    "examples": [
+      {
+        "word": "রং",
+        "image": "rong.png",
+        "audio": "words/rong.m4a"
+      },
+      {
+        "word": "ফড়িং",
+        "image": "fding.png",
+        "audio": "words/fding.m4a"
+      },
+      {
+        "word": "শিং",
+        "image": "shing.png",
+        "audio": "words/shing.m4a"
+      },
+      {
+        "word": "সিংহ",
+        "image": "singho.png",
+        "audio": "words/singho.m4a"
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "char": "ঃ",
+    "type": "consonant",
+    "audio": "letters/h2.m4a",
+    "examples": [
+      {
+        "word": "দুঃখ",
+        "image": "dukkho.png",
+        "audio": "words/dukkho.m4a"
+      }
+    ]
+  },
+  {
+    "id": "nn",
+    "char": "ঁ",
+    "type": "consonant",
+    "audio": "letters/nn.m4a",
+    "examples": [
+      {
+        "word": "চাঁদ",
+        "image": "chand.png",
+        "audio": "words/chand.m4a"
+      },
+      {
+        "word": "বাঁশি",
+        "image": "banshi.png",
+        "audio": "words/banshi.m4a"
+      },
+      {
+        "word": "ষাঁড়",
+        "image": "shar.png",
+        "audio": "words/shar.m4a"
+      },
+      {
+        "word": "ঢেঁড়স",
+        "image": "dheros.png",
+        "audio": "words/dheros.m4a"
+      }
+    ]
+  }
 ]

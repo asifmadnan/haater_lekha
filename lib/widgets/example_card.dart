@@ -31,6 +31,7 @@ class _ExampleCarouselState extends State<ExampleCarousel> {
           height: 240,
           child: PageView.builder(
             controller: _controller,
+            padEnds: false,
             itemCount: widget.examples.length,
             onPageChanged: (i) => setState(() => _current = i),
             itemBuilder: (context, i) => Padding(
