@@ -48,3 +48,9 @@ app.*.map.json
 .env
 *.env
 
+# Android signing — keep local, never commit
+android/key.properties
+android/app/keystore.jks
+android/app/*.jks
+android/app/*.old
+
